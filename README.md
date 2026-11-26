@@ -1,7 +1,7 @@
 # AutoPic
 AutoPic is a privacy-first Android photo app prototype focused on three core capabilities:
-- on-device photo enhancement without modifying originals
-- local gallery search and similarity matching
+- non-destructive photo previews without modifying originals
+- local browsing and filename search for photos selected by the user
 - a safe assistant that proposes actions instead of acting on its own
 
 ## Current implementation
@@ -9,7 +9,12 @@ This repository now contains an Android app scaffold built with Jetpack Compose.
 - a gallery/library view
 - a search experience
 - an assistant tab with safe suggestions
-- settings toggles for offline and consent-aware behavior
+- settings and privacy information
+- Android Photo Picker selection for up to 30 images per selection
+- local filename search over selected photos
+- a display-only brightness preview with strength control and reset
+
+The current enhancement screen does not save or export a copy. Search is limited to selected photo filenames; visual search, OCR, persistent indexing, and assistant tools are not implemented yet. Selected photo references are held in memory for the current app session.
 
 ## Run locally
 1. Install JDK 21.

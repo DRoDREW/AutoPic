@@ -8,9 +8,10 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            AutoPicTheme {
-                AutoPicApp()
-            }
+            AutoPicRoot(
+                preferencesRepository = (application as AutoPicApplication)
+                    .container.preferencesRepository
+            )
         }
     }
 }
